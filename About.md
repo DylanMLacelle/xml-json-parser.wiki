@@ -1,0 +1,2 @@
+# About this project
+This project was an application made by Dylan Lacelle, a student for a school assignment. Little background, this was the first application I made in node.js and it was very fun to make.
